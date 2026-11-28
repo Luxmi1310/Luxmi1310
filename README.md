@@ -1,27 +1,53 @@
-<h1 align="center">Hi 👋, I'm luxmi</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Hi 👋, I'm Luxmi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=luxmi1310&label=Profile%20views&color=0e75b6&style=flat" alt="luxmi1310" /> </p>
+### Full Stack Developer | PHP & Laravel Developer | BCA Graduate
 
-- 🔭 I’m currently working on **Event Handling Project**
+I'm a software developer from India with **10 months of practical experience** in Full Stack and Backend Development. I enjoy building responsive web applications, developing backend functionality, working with databases, and solving real-world problems through code.
 
-- 🌱 I’m currently learning **BACKEND DEVELOPMENT**
+### 💼 Experience
 
-- 👨‍💻 All of my projects are available at [https://github.com/Luxmi1310/](https://github.com/Luxmi1310/)
+- **6 Months** – Full Stack Development Internship
+- **4 Months** – Backend Developer Trainee
 
-- 💬 Ask me about **HTML,CSS,JAVASCRIPT,PHP**
+### 🚀 What I'm Working On
 
-- 📫 How to reach me **singhluxmi86@gmail.com**
+- 🔭 Currently working on **Event Management Project**
+- 🌱 Learning **React.js and Node.js**
+- 💻 Interested in Backend Development and Full Stack Development
+- 👨‍💻 Explore my projects: [GitHub Repositories](https://github.com/Luxmi1310)
+- 💬 Ask me about **HTML, CSS, JavaScript, PHP, MySQL, and Laravel**
+- 📫 Reach me at: **singhluxmi86@gmail.com**
+- 📄 [View My Resume](https://github.com/Luxmi1310/CV)
+- ⚡ Fun fact: I learn faster by building and breaking projects than by just watching tutorials!
 
-- 📄 Know about my experiences [https://github.com/Luxmi1310/CV](https://github.com/Luxmi1310/CV)
+### 🤝 Connect with Me
 
-- ⚡ Fun fact **I learn Faster by building and breaking projects then by watching tutorials**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://www.linkedin.com/in/luxmi-singh-814978361/" target="_blank">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin" width="40" height="40"/>
+</a>
+<a href="https://github.com/Luxmi1310" target="_blank">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
+</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+### 🛠️ Languages and Tools
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=luxmi1310&show_icons=true&locale=en&layout=compact" alt="luxmi1310" /></p>
+<p align="left">
+<a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/></a>
+<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/></a>
+<a href="https://getbootstrap.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" width="40" height="40" alt="Bootstrap"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/></a>
+<a href="https://jquery.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original-wordmark.svg" width="40" height="40" alt="jQuery"/></a>
+<a href="https://www.php.net/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40" alt="PHP"/></a>
+<a href="https://laravel.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" height="40" alt="Laravel"/></a>
+<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" alt="MySQL"/></a>
+<a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/></a>
+<a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" alt="Node.js"/></a>
+<a href="https://wordpress.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" width="40" height="40" alt="WordPress"/></a>
+</p>
+
+### 📊 GitHub Statistics
+
+<p>
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=Luxmi1310&show_icons=true&locale=en
