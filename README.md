@@ -17,7 +17,7 @@ I'm a software developer from India with **10 months of practical experience** i
 - 👨‍💻 Explore my projects: [GitHub Repositories](https://github.com/Luxmi1310)
 - 💬 Ask me about **HTML, CSS, JavaScript, PHP, MySQL, and Laravel**
 - 📫 Reach me at: **singhluxmi86@gmail.com**
-- 📄 [View My Resume](https://github.com/Luxmi1310/CV)
+- 📄 [View My Resume](https://github.com/Luxmi1310/CV/blob/main/luxmi_cv.docx)
 - ⚡ Fun fact: I learn faster by building and breaking projects than by just watching tutorials!
 
 ### 🤝 Connect with Me
